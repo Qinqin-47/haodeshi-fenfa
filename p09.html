@@ -57,10 +57,10 @@
 </header>
 <main>
   <div class="top-bar">
-    <button class="btn" data-act="copy-full">📝 一键复制标题＋正文（主推标题）</button>
+    <button class="btn" data-act="copy-full">📝 一键复制文案（标题＋正文＋话题）</button>
     <button class="btn jump" data-act="publish">🚀 打开小红书图文发布页</button>
   </div>
-  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①复制标题＋正文 → ②长按保存全部图片 → ③打开发布页粘贴上传；话题用下方话题词逐个点选，按钮打不开就复制链接到浏览器打开</div>
+  <div style="text-align:center;margin:-4px 0 12px;font-size:12px;color:#a09286;">三步发布：①复制文案（标题＋正文＋话题） → ②长按保存全部图片 → ③打开发布页粘贴上传；话题已随文案一起复制，若没变蓝再用下方关键词点选，按钮打不开就复制链接到浏览器打开</div>
 
   <section class="card"><h2><span class="no">1</span><span>配图（按 P1→P3 顺序上传，共 3 张，保留原图比例）</span></h2><div class="img-grid">
     <div class="img-card"><img src="p09_1.jpg" alt="封面·几人围锅" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">P1｜封面·几人围锅</span><span class="p-desc">竖屏原图比例，810×1080，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div><div class="img-card"><img src="p09_1.jpg" alt="丸子青菜盘" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">P2｜丸子青菜盘</span><span class="p-desc">横屏原图比例，1080×720，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div><div class="img-card"><img src="p09_1.jpg" alt="粉面配菜" onclick="window.open(this.src)"><div class="img-meta"><span class="p-tag">P3｜粉面配菜</span><span class="p-desc">横屏原图比例，1080×720，门店实拍调色，无贴纸无文字</span></div><span class="save-hint">📱 手机长按保存 ｜ 💻 电脑右键「另存为」｜ 点击看大图</span></div>
@@ -79,7 +79,7 @@
 你们学生时代聚餐，一般预算人均多少？</div>
     <div class="action-row">
       <button class="btn" data-act="copy-body">复制正文</button>
-      <button class="btn ghost" data-act="copy-full">复制标题＋正文（主推标题）</button>
+      <button class="btn ghost" data-act="copy-full">复制文案（标题＋正文＋话题｜主推标题）</button>
     </div></section>
 
   <section class="card"><h2><span class="no">4</span><span>话题标签（共 10 个）</span></h2><div class="tags">
@@ -95,7 +95,7 @@
     <button type="button" class="tag kw" data-act="copy-tag" title="点击复制关键词（不带#）">#青春聚餐</button>
   </div><div class="action-row"><button class="btn" data-act="copy-tag-words">📋 复制全部话题关键词（逐行）</button></div>
     <div class="tag-guide">
-      <b>话题怎么打上：</b>正文粘贴后先换行，点小红书输入框下方的「# 话题」按钮（或手动输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条；<b>显示成蓝色话题才算打上</b>。直接把 <code>#话题</code> 整段粘贴只会变纯文字，平台不会自动识别。
+      <b>话题怎么打上：</b>一键复制的文案末尾已带全部 <code>#话题</code>；如果粘贴后显示为纯文字（平台未识别），请在小红书输入框点「# 话题」按钮（或输入 <code>#</code>），再点下面任意一个话题词复制关键词、粘贴到话题搜索框，点选同名词条，<b>显示成蓝色话题才算打上</b>。
     </div>
     <div class="note">品牌词 #好德食牛杂煲 每篇必带；本篇主推「预算有限学生党」角度。</div></section>
 
@@ -140,7 +140,7 @@ document.querySelector('main').addEventListener('click', function(e) {
   const btn = e.target.closest('[data-act]');
   if (!btn) return;
   const act = btn.dataset.act;
-  if (act === 'copy-full') copyText(DATA.title + '\n\n' + DATA.body, btn, '✓ 标题＋正文已复制；话题请用下方关键词逐个点选');
+  if (act === 'copy-full') copyText(DATA.title + '\n\n' + DATA.body + '\n\n' + tagStr(), btn, '✓ 标题＋正文＋' + DATA.tags.length + '个话题已复制；若话题没变蓝，再用下方关键词逐个点选');
   else if (act === 'copy-title') copyText(DATA.title, btn);
   else if (act === 'copy-alt') copyText(btn.dataset.val, btn);
   else if (act === 'copy-body') copyText(document.getElementById('bodyBox').innerText, btn);

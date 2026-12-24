@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>好德食牛杂煲 · 抖音引流爆款组品方案</title>
+<style>
+  :root{
+    --red:#C8342B; --red-d:#9E221B; --cream:#FBF4E8; --ink:#2B1E1A; --muted:#7A6A62;
+    --line:#EADCCB; --card:#FFFFFF; --gold:#B8863B; --ok:#1F7A45; --bad:#C0392B;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.65;font-size:15px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 16px 64px}
+  header{background:linear-gradient(135deg,#B02A22 0%,#8E1A14 100%);color:#FFF7E8;padding:30px 16px 26px;margin-bottom:18px}
+  header .inner{max-width:980px;margin:0 auto}
+  .eyebrow{font-size:12px;letter-spacing:2px;opacity:.82;margin-bottom:8px}
+  h1{font-size:26px;line-height:1.3;margin:0 0 8px;font-weight:800}
+  .sub{font-size:13px;opacity:.92}
+  h2{font-size:19px;margin:34px 0 12px;padding-left:12px;border-left:5px solid var(--red);line-height:1.3}
+  h3{font-size:16px;margin:20px 0 8px}
+  p{margin:8px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .kpi{background:#FFF9EF;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .kpi .k{font-size:12px;color:var(--muted)}
+  .kpi .v{font-size:22px;font-weight:800;color:var(--red);margin:2px 0}
+  .kpi .n{font-size:12px;color:var(--muted)}
+  .pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:#F6E3D2;color:#8E3A1C;margin:0 6px 6px 0}
+  .pill.red{background:var(--red);color:#fff}
+  .pill.ok{background:#E3F3E8;color:var(--ok)}
+  .pill.bad{background:#FBE4E1;color:var(--bad)}
+  .note{font-size:12px;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border-radius:12px;overflow:hidden}
+  th,td{padding:8px 9px;border-bottom:1px solid #F0E6DA;text-align:left;vertical-align:top}
+  th{background:#F7EBDD;font-weight:700;white-space:nowrap}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .total{font-weight:800;background:#FFF9EF}
+  .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:10px 0}
+  .tblwrap table{border-radius:0}
+  /* 抖音团购卡片模拟 */
+  .dy{border:1px solid #EFDCCB;border-radius:16px;overflow:hidden;background:#fff}
+  .dy-top{background:linear-gradient(135deg,#C8342B,#E0643B);color:#FFF3E4;padding:16px;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .dy-price{font-size:40px;font-weight:900;line-height:1}
+  .dy-price small{font-size:16px;font-weight:700}
+  .dy-price .cur{font-size:20px;margin-right:2px}
+  .dy-old{font-size:13px;opacity:.92;text-align:right}
+  .dy-body{padding:14px 16px}
+  .dy-title{font-size:17px;font-weight:800;line-height:1.45;margin:0 0 6px}
+  .dy-tags{margin:6px 0 10px}
+  .dy-list{margin:0;padding:0;list-style:none}
+  .dy-list li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed #F0E2D2;font-size:14px}
+  .dy-list li:last-child{border-bottom:none}
+  .dy-list .r{color:var(--muted);white-space:nowrap}
+  .dy-sec{font-weight:700;font-size:13px;color:var(--red-d);margin:10px 0 2px}
+  /* 计算器 */
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+  @media(max-width:760px){.calc{grid-template-columns:1fr}}
+  .field{margin-bottom:10px}
+  .field label{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:3px}
+  .field input{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;background:#FFFDF9;color:var(--ink)}
+  .result{background:#2B1E1A;color:#FFF3E4;border-radius:12px;padding:16px}
+  .result .big{font-size:34px;font-weight:900;line-height:1.2}
+  .result .big small{font-size:14px;font-weight:600;opacity:.8}
+  .result .row{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;opacity:.92}
+  .status{margin-top:10px;padding:8px 10px;border-radius:8px;font-size:13px;font-weight:700}
+  .status.ok{background:#1F7A45;color:#fff}
+  .status.bad{background:#C0392B;color:#fff}
+  .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px 0}
+  .step{background:#FFF9EF;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .step b{color:var(--red-d)}
+  .script{background:#FFF9EF;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+  .script h4{margin:0 0 6px;font-size:15px}
+  .script p{margin:4px 0;font-size:13.5px}
+  blockquote{margin:10px 0;padding:10px 14px;background:#FFF6E9;border-left:4px solid var(--gold);border-radius:0 8px 8px 0;font-size:13.5px}
+  footer{margin-top:40px;padding-top:14px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)}
+  ol,ul{padding-left:20px;margin:6px 0}
+  li{margin:3px 0}
+  @media print{body{background:#fff}.card,.tblwrap{box-shadow:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <div class="eyebrow">好德食牛杂煲 × 抖音生活服务 · 组品方案</div>
+    <h1>抖音引流爆款：79 元「现焖足秤」招牌牛杂煲双人餐</h1>
+    <div class="sub">顺德容桂 · 环山路二巷2号 ｜ 2026-12-24 ｜ 口径：单人成本按 30 元/斤（熟杂净重），其余为估算，见文末待核清单</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <div class="grid">
+      <div class="kpi"><div class="k">抖音引流价 / 划线价</div><div class="v">¥79 <span style="font-size:13px;color:#7A6A62;font-weight:600">/ ¥148（5.3折）</span></div><div class="n">人均 39.5 元 · 贴着自助价格带下沿</div></div>
+      <div class="kpi"><div class="k">单份成本（食材+耗材）</div><div class="v">¥42.0</div><div class="n">净牛杂 8 两 24 元 + 配菜主食 11.3 + 茶位酱料开炉耗材 6.7</div></div>
+      <div class="kpi"><div class="k">单份净利润（含 3% 达人佣金）</div><div class="v">¥32.2 ✓</div><div class="n">扣平台 3.1% + 佣金 3%，高于 30 元红线</div></div>
+      <div class="kpi"><div class="k">红线</div><div class="v">佣金 ≤ 5%</div><div class="n">佣金 5% 利润 30.6；8% 掉到 28.2，破线</div></div>
+    </div>
+  </div>
+
+  <h2>一、为什么是「79 元 · 8 两净杂」——三条判断</h2>
+  <div class="card">
+    <p><b>1. 价格贴着自助打，价值反着说。</b>容桂抖音上的牛杂自助是 38.9 元/人、76.9 元双人，北滘、大良在 40+～55 元/人。我们 79 元双人 = 人均 39.5 元，比容桂自助单人还便宜；话术不拼「任吃」，拼「同样 40 块，自助给你冻品边角料，我们一锅端上桌 8 两净牛杂，还不用自己涮」。</p>
+    <p><b>2. 门店做不了自助，就做「准自助体验」。</b>面积小不放自助台，但可以做两件零成本的事：① 一锅端上桌 + 6 碟配菜铺满桌（视觉上就是「满配」）；② 小料/酸萝卜/辣椒/紫苏薄荷 设自取角（成本每人不到 1 元），把「自己动手」的自助感留住。</p>
+    <p><b>3. 30 元利润靠结构守，不靠偷工。</b>牛杂给到 8 两（成本 24），配菜全部用 10 元小份的素菜（每碟成本 0.8～2.5），茶位/酱料/开炉费全含（成本 6.7，但省掉抖音最招差评的「到店加价」）。这样 79 元仍有 32 元利润，且每一口都对得起 4.6 分。</p>
+  </div>
+
+  <h2>二、主推款：抖音团购卡片（照着填）</h2>
+  <div class="dy">
+    <div class="dy-top">
+      <div class="dy-price"><span class="cur">¥</span>79</div>
+      <div class="dy-old">门市价 ¥148<br>≈ 5.3 折 ｜ 人均 ¥39.5</div>
+    </div>
+    <div class="dy-body">
+      <div class="dy-title">【现焖足秤】招牌牛杂煲双人餐（8两净杂+6配菜+主食+茶位酱料全含）</div>
+      <div class="dy-tags">
+        <span class="pill red">容桂牛杂煲</span><span class="pill">2人份</span><span class="pill">无需预约</span><span class="pill">开炉/茶位/酱料全含</span><span class="pill ok">随时退 · 过期自动退</span>
+      </div>
+      <div class="dy-sec">主菜</div>
+      <ul class="dy-list">
+        <li><span>招牌牛杂煲 · 净牛杂 8 两（400g，上桌前称重）</span><span class="r">¥54</span></li>
+      </ul>
+      <div class="dy-sec">配菜（6 样）</div>
+      <ul class="dy-list">
+        <li><span>白萝卜（垫底）</span><span class="r">¥10</span></li>
+        <li><span>黄豆芽（垫底）</span><span class="r">¥10</span></li>
+        <li><span>豆泡</span><span class="r">¥10</span></li>
+        <li><span>面筋</span><span class="r">¥10</span></li>
+        <li><span>生菜 / 娃娃菜</span><span class="r">¥10</span></li>
+        <li><span>土豆</span><span class="r">¥10</span></li>
+      </ul>
+      <div class="dy-sec">主食</div>
+      <ul class="dy-list"><li><span>面饼</span><span class="r">¥10</span></li></ul>
+      <div class="dy-sec">其他（全含，到店 0 加价）</div>
+      <ul class="dy-list">
+        <li><span>开炉费</span><span class="r">¥10</span></li>
+        <li><span>秘制酱料 × 2 位</span><span class="r">¥6</span></li>
+        <li><span>茶位 × 2 位</span><span class="r">¥8</span></li>
+      </ul>
+      <ul class="dy-list"><li class="total"><span>门市价合计</span><span class="r">¥148</span></li></ul>
+    </div>
+  </div>
+  <p class="note">划线价按门店菜单真实价拼出（净牛杂 68 元/斤×0.8=54；素菜/面饼 10 元/小份×7=70；开炉 10；酱料 3 元/位×2=6；茶位 4 元/位×2=8），不是随手写的高原价，经得起平台核价和顾客比对。</p>
+
+  <h3>购买须知（直接抄进抖音来客）</h3>
+  <div class="card">
+    <ul>
+      <li><b>有效期：</b>购买后 30 天内有效，过期自动退、随时可退。</li>
+      <li><b>可用时间：</b>周一至周日 10:30–14:00、17:00–21:00（营业时间内，节假日通用）。</li>
+      <li><b>预约：</b>无需预约，高峰期需等位。</li>
+      <li><b>使用规则：</b>每桌限用 1 张；仅限堂食，不打包、不兑现、不找零；不与其他优惠同享。</li>
+      <li><b>超出人数：</b>第 3 位起茶位+酱料 3 元/位；米饭 3 元/碗。</li>
+      <li><b>不包含：</b>酒水饮料、米饭、单点加菜。</li>
+      <li><b>足秤承诺：</b>净牛杂现场称重 8 两，不足当场补足（写进详情页，是抗差评的护城河）。</li>
+    </ul>
+  </div>
+
+  <h2>三、成本与利润：79 元怎么算出 32 元</h2>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>成本项</th><th>规格</th><th class="num">单价口径</th><th class="num">成本（元）</th></tr></thead>
+      <tbody>
+        <tr><td>净牛杂</td><td>8 两 / 400g</td><td class="num">30 元/斤（你给的价）</td><td class="num">24.00</td></tr>
+        <tr><td>白萝卜（垫底）</td><td>约 250g</td><td class="num">估算</td><td class="num">1.20</td></tr>
+        <tr><td>黄豆芽（垫底）</td><td>约 150g</td><td class="num">估算</td><td class="num">0.80</td></tr>
+        <tr><td>豆泡</td><td>1 份</td><td class="num">估算</td><td class="num">2.50</td></tr>
+        <tr><td>面筋</td><td>1 份</td><td class="num">估算</td><td class="num">2.00</td></tr>
+        <tr><td>生菜 / 娃娃菜</td><td>1 份</td><td class="num">估算</td><td class="num">1.80</td></tr>
+        <tr><td>土豆</td><td>1 份</td><td class="num">估算</td><td class="num">1.20</td></tr>
+        <tr><td>面饼</td><td>1 份</td><td class="num">估算</td><td class="num">1.80</td></tr>
+        <tr><td>茶位</td><td>2 位</td><td class="num">0.8 元/位</td><td class="num">1.60</td></tr>
+        <tr><td>秘制酱料</td><td>2 位</td><td class="num">0.8 元/位</td><td class="num">1.60</td></tr>
+        <tr><td>开炉 / 燃气</td><td>1 锅</td><td class="num">估算</td><td class="num">2.50</td></tr>
+        <tr><td>餐具 / 纸巾 / 损耗</td><td>1 套</td><td class="num">估算</td><td class="num">1.00</td></tr>
+        <tr class="total"><td colspan="3">单份成本合计</td><td class="num">42.00</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">除牛杂 30 元/斤外，其余为容桂市场均价估算，请用门店实际采购价替换（页面下方计算器可直接改）。</p>
+
+  <h3>不同佣金 / 渠道下的净利润（售价 79 元）</h3>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>场景</th><th class="num">平台费</th><th class="num">达人佣金</th><th class="num">单份利润</th><th>是否达标（≥30）</th></tr></thead>
+      <tbody>
+        <tr><td>抖音主站 · 自播/短视频挂载</td><td class="num">3.1%</td><td class="num">0%</td><td class="num">34.55</td><td><span class="pill ok">达标</span></td></tr>
+        <tr class="total"><td>抖音主站 · 达人佣金 3%（推荐）</td><td class="num">3.1%</td><td class="num">3%</td><td class="num">32.18</td><td><span class="pill ok">达标 · 主推设置</span></td></tr>
+        <tr><td>抖音主站 · 达人佣金 5%（上限）</td><td class="num">3.1%</td><td class="num">5%</td><td class="num">30.60</td><td><span class="pill ok">刚过线</span></td></tr>
+        <tr><td>抖音主站 · 达人佣金 8%</td><td class="num">3.1%</td><td class="num">8%</td><td class="num">28.23</td><td><span class="pill bad">破线</span></td></tr>
+        <tr><td>抖音主站 · 达人佣金 10%</td><td class="num">3.1%</td><td class="num">10%</td><td class="num">26.65</td><td><span class="pill bad">破线</span></td></tr>
+        <tr><td>抖省省渠道 · 佣金 3%</td><td class="num">6.1%</td><td class="num">3%</td><td class="num">29.81</td><td><span class="pill bad">差 0.2 元</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">平台费取 2.5% 佣金 + 0.6% 支付通道（抖音主站火锅类目 2.5%，2026-12 官方否认涨价；抖省省渠道火锅为 5.5%）。结论：<b>引流款只在抖音主站放量，达人佣金设 3%，最高不超过 5票；抖省省渠道若自动分发，把达人佣金设为 0 即可过线。</b></p>
+
+  <h3>测算器（改数字即时看利润）</h3>
+  <div class="card">
+    <div class="calc">
+      <div>
+        <div class="field"><label><span>抖音售价（元）</span><span>建议 79</span></label><input id="price" type="number" step="0.1" value="79"></div>
+        <div class="field"><label><span>净牛杂克重（g）</span><span>8 两 = 400g</span></label><input id="gram" type="number" step="10" value="400"></div>
+        <div class="field"><label><span>牛杂成本（元/斤）</span><span>你给的口径 30</span></label><input id="beef" type="number" step="0.5" value="30"></div>
+        <div class="field"><label><span>配菜 + 主食成本（元）</span><span>6 素 + 面饼</span></label><input id="side" type="number" step="0.1" value="11.3"></div>
+        <div class="field"><label><span>茶位/酱料/开炉/耗材（元）</span><span>全包成本</span></label><input id="ops" type="number" step="0.1" value="6.7"></div>
+        <div class="field"><label><span>平台费 + 支付通道（%）</span><span>2.5 + 0.6</span></label><input id="fee" type="number" step="0.1" value="3.1"></div>
+        <div class="field"><label><span>达人佣金（%）</span><span>建议 ≤5</span></label><input id="comm" type="number" step="0.5" value="3"></div>
+      </div>
+      <div class="result">
+        <div class="row"><span>实收（扣平台+佣金）</span><span id="net">—</span></div>
+        <div class="row"><span>单份成本（食材+耗材）</span><span id="bom">—</span></div>
+        <div class="row"><span>毛利率（占售价）</span><span id="margin">—</span></div>
+        <div style="margin-top:8px;font-size:12px;opacity:.75">单份净利润</div>
+        <div class="big"><span id="profit">—</span><small> 元</small></div>
+        <div id="status" class="status ok">—</div>
+        <div id="hint" class="note" style="color:#E8D6C4;margin-top:8px">—</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>敏感度：什么情况下会跌破 30 元</h3>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>变量</th><th>变化</th><th class="num">单份利润（佣金 3%）</th><th>判断</th></tr></thead>
+      <tbody>
+        <tr><td>牛杂进价</td><td>28 元/斤</td><td class="num">33.78</td><td>安全</td></tr>
+        <tr><td>牛杂进价</td><td>30 元/斤（基准）</td><td class="num">32.18</td><td>安全，余量 2.2 元</td></tr>
+        <tr><td>牛杂进价</td><td>32 元/斤</td><td class="num">30.58</td><td>临界</td></tr>
+        <tr><td>牛杂进价</td><td>34 元/斤</td><td class="num">28.98</td><td>破线 → 改 7 两或调价 84.9</td></tr>
+        <tr><td>净杂克重</td><td>7 两（350g）</td><td class="num">35.18</td><td>安全但肉感偏薄</td></tr>
+        <tr><td>净杂克重</td><td>9 两（450g）</td><td class="num">29.18</td><td>破线，不建议</td></tr>
+        <tr><td>售价</td><td>76.9 元（对标自助双人价）</td><td class="num">30.21</td><td>勉强过线，只做首发限量</td></tr>
+        <tr><td>售价</td><td>84.9 元</td><td class="num">37.72</td><td>更稳，但失去「7 字头」点击优势</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">调价/改克重的触发线：牛杂进价 ≥33 元/斤，或单份成本 ≥44.2 元，就动克重（减 1 两）或调价到 84.9，不要动佣金（佣金已经是 3%）。</p>
+
+  <h2>四、组品矩阵：一个引流款带两个利润款</h2>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>角色</th><th>商品名（建议）</th><th class="num">抖音价</th><th class="num">划线价</th><th>内容</th><th class="num">成本</th><th class="num">利润</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="pill red">引流爆款</span></td>
+          <td>【现焖足秤】招牌牛杂煲双人餐</td>
+          <td class="num"><b>¥79</b></td><td class="num">¥148（5.3折）</td>
+          <td>净杂 8 两 + 6 素配菜 + 面饼 + 茶位/酱料/开炉全含</td>
+          <td class="num">42.0</td><td class="num">32.2</td>
+        </tr>
+        <tr>
+          <td><span class="pill">利润款 · 双拼</span></td>
+          <td>【双拼满配】牛杂牛腩煲双人餐</td>
+          <td class="num"><b>¥128</b></td><td class="num">¥223（5.7折）</td>
+          <td>净杂 1 斤 + 牛腩 4 两 + 手打肉丸 + 牛血 + 6 素 + 面饼 + 全含</td>
+          <td class="num">72.5</td><td class="num">45.1</td>
+        </tr>
+        <tr>
+          <td><span class="pill">利润款 · 多人</span></td>
+          <td>【围炉开煲】牛杂煲 4 人餐</td>
+          <td class="num"><b>¥178</b></td><td class="num">¥270（6.6折）</td>
+          <td>净杂 1.5 斤 + 手打肉丸 + 牛血 + 8 素 + 面饼 2 份 + 4 位全含</td>
+          <td class="num">81.8</td><td class="num">81.8</td>
+        </tr>
+        <tr>
+          <td><span class="pill">到店加购</span></td>
+          <td>手打肉丸 / 牛血 / 炸腐竹（3 选 1）</td>
+          <td class="num">¥9.9</td><td class="num">¥18</td>
+          <td>核销时店员一句话加购，桌桌可推</td>
+          <td class="num">2.5～6.0</td><td class="num">3.1～6.6</td>
+        </tr>
+        <tr>
+          <td><span class="pill">到店加购</span></td>
+          <td>净牛杂加量 半斤</td>
+          <td class="num">¥26</td><td class="num">¥34</td>
+          <td>2 人以上觉得不够时加，原锅现加</td>
+          <td class="num">15.0</td><td class="num">8.9</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">利润口径：128 / 178 两款按达人佣金 5% 计；79 引流款按 3% 计；加购按 5% 计。牛腩按 40 元/斤估算（待你核实），牛腩价涨到 50 元/斤时 128 款利润仍有 41 元。</p>
+
+  <h2>五、渠道区隔：不和门店 98 元 A 餐、点评 124/126 打架</h2>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>渠道</th><th>产品</th><th class="num">价格</th><th>净牛杂</th><th>配菜 / 主食</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>门店菜单</td><td>尝鲜 A 餐（1–2 人）</td><td class="num">¥98</td><td>1 斤（牛杂/牛腩二选一）</td><td>手打肉糕 + 青菜 + 萝卜 + 豆泡 + 面筋</td><td>保持不动</td></tr>
+        <tr><td>大众点评</td><td>【滋补养生】牛杂煲双人餐</td><td class="num">¥124</td><td>新鲜牛杂煲（零售 ¥88，约 1.2–1.3 斤，待核）</td><td>萝卜/豆泡/面筋/豆芽/面/青菜 + 茶水开锅酱料</td><td>保持不动，半年售 200+ 的主力</td></tr>
+        <tr><td>大众点评</td><td>【寻味顺德】双人牛杂煲套餐</td><td class="num">¥126</td><td>秘制牛杂煲/酱香牛腩煲（零售 ¥68，1 斤）</td><td>荤配菜 4 选 2 + 素菜 6 选 3 + 面饼 + 全含</td><td>保持不动</td></tr>
+        <tr><td>大众点评</td><td>【涮出快乐】牛杂煲 4 人餐</td><td class="num">¥188</td><td>牛杂煲/牛腩煲（零售 ¥132）</td><td>牛血、青菜、面、炸腐竹、鱼皮角、萝卜、豆泡、豆芽、面筋 + 饮料</td><td>保持不动</td></tr>
+        <tr style="background:#FFF4E8"><td>抖音</td><td>【现焖足秤】招牌牛杂煲双人餐</td><td class="num"><b>¥79</b></td><td>8 两</td><td>6 素 + 面饼 + 全含</td><td>抖音专享份量，名字带「抖音专享」</td></tr>
+        <tr style="background:#FFF4E8"><td>抖音</td><td>【双拼满配】牛杂牛腩煲双人餐</td><td class="num"><b>¥128</b></td><td>1 斤 + 牛腩 4 两</td><td>肉丸 + 牛血 + 6 素 + 面饼 + 全含</td><td>双拼组合，点评没有</td></tr>
+        <tr style="background:#FFF4E8"><td>抖音</td><td>【围炉开煲】牛杂煲 4 人餐</td><td class="num"><b>¥178</b></td><td>1.5 斤</td><td>肉丸 + 牛血 + 8 素 + 面 2 + 全含</td><td>比点评 188 少 4 两、便宜 10 元</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <p><b>防比价三句话（写进详情页 + 店员口径）：</b></p>
+    <ol>
+      <li><b>克重写清楚：</b>抖音款名字里就带「8 两净杂」，详情页第一行写「抖音专享份量：净牛杂 8 两（400g）」；点评款不改名、不改价、不改量。</li>
+      <li><b>不叫「同款」：</b>抖音款叫「现焖足秤双人餐」，不蹭点评「滋补养生/寻味顺德」的名字；顾客问就说「抖音是尝鲜份量，点评是大份量」。</li>
+      <li><b>差价说得通：</b>点评 124 比抖音 79 贵 45 元，多的是 4–5 两牛杂 + 茶水，按菜单 68 元/斤算价值 27–34 元，加上分量更足，账对得上。前提是点评 124 的实际净杂必须 ≥1.2 斤（见待核清单第 2 条）。</li>
+    </ol>
+  </div>
+
+  <h2>六、内容与流量：冷启动 14 天怎么打</h2>
+  <div class="card">
+    <p><b>先修账号（第 1 天就做）：</b>本店抖音号现有 3161 条作品、541 粉，混着泡脚、通用砂锅菜等无关素材。把无关旧作设「仅自己可见」（不要删，防判异常），昵称统一为「好德食牛杂煲·容桂」，简介写「顺德容桂环山路二巷2号｜4.6分 628条好评｜招牌现焖牛杂煲」，主页挂团购。</p>
+  </div>
+
+  <h3>5 条自拍短视频（照着拍）</h3>
+  <div class="script">
+    <h4>① 上秤这条必须第一条发（信任钩子）</h4>
+    <p><b>开头 3 秒：</b>「8 两净牛杂，我现在称给你看。」（镜头怼电子秤，牛杂倒进盆里，秤显示 400g）</p>
+    <p><b>中段：</b>「多一两算我输。萝卜豆芽垫底不算重量，6 碟配菜摆满一桌，面饼、茶位、酱料、开炉费全包，到店一分钱不用加。」</p>
+    <p><b>结尾：</b>「抖音 79，双人，左下方先囤，随时退。」</p>
+  </div>
+  <div class="script">
+    <h4>② 同样 40 块，你选哪个（对比钩子，不点名、不贬低）</h4>
+    <p><b>开头 3 秒：</b>「容桂吃牛杂，40 块一个人，你是想自己涮一晚上，还是坐下来等一锅现焖的端上来？」</p>
+    <p><b>中段：</b>镜头一边是翻滚的牛杂煲特写，一边是 6 碟配菜依次入镜；字幕：「不拼任吃，拼每一块都是净杂。」</p>
+    <p><b>结尾：</b>「人均 39.5，开炉茶位酱料都含了，链接在左下角。」</p>
+  </div>
+  <div class="script">
+    <h4>③ 开锅 ASMR（完播钩子）</h4>
+    <p>15–20 秒无口播：砂锅盖揭开、热气、酱汁咕嘟、筷子夹起牛肚/牛肠拉丝、萝卜吸汁特写；结尾一行字「8 两净杂 · 6 配菜 · 79」。配乐用本地生活热歌。</p>
+  </div>
+  <div class="script">
+    <h4>④ 老板/主理人出镜（4.6 分背书）</h4>
+    <p>「在容桂环山路巷子里做了这些年，628 条评价 4.6 分。牛杂我们只做新鲜的，早上处理、中午开锅。抖音来的街坊，79 块 8 两净杂，我亲自称。」</p>
+  </div>
+  <div class="script">
+    <h4>⑤ 午市独占（填时段空档）</h4>
+    <p>「容桂 10 点半就开锅的牛杂煲，附近上班的、接孩子的，11 点到店不用等，79 块两个人吃撑。」拍摄点：11:00 门口实景 + 上锅画面。</p>
+  </div>
+
+  <h3>达人 · 投放 · 直播 · 核销</h3>
+  <div class="flow">
+    <div class="step"><b>达人（10–20 个）</b><br>只找佛山/顺德本地探店号（1 万–10 万粉），要求挂门店 POI + 团购链接。引流款佣金 3%（最高 5%），128/178 利润款可给 8%–10%。先置换后付费，单条 0–200 元。</div>
+    <div class="step"><b>本地推</b><br>定向门店 3–5km（容桂为主，可带大良、伦教边缘），25–45 岁，美食/火锅/粤菜兴趣。前 3 天 100 元/天测素材，跑出 1 条 ROI 正的再加到 200–300 元/天。</div>
+    <div class="step"><b>直播</b><br>每天 11:00–12:00、17:00–18:00 各 1 小时，就在灶台/门口播「边煲边卖」。话术三件套：称重、全含、随时退。不喊「自助/任吃」。</div>
+    <div class="step"><b>核销与复购</b><br>核销时引导加企微/进群；收藏打卡送 9.9 加菜券；桌贴二维码引导好评（带「牛杂煲」「顺德味道」关键词）；7 天复购券。</div>
+  </div>
+
+  <h3>14 天排期与目标</h3>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th>阶段</th><th>动作</th><th>看什么数</th></tr></thead>
+      <tbody>
+        <tr><td>D1–D3</td><td>账号清理改名；拍上秤/开锅/6 碟配菜素材；上架 3 个 SKU + 5 张头图（一锅六碟俯拍、上秤、沸腾特写、菜单价目、门店门头）</td><td>商品审核通过；头图点击率</td></tr>
+        <tr><td>D4–D7</td><td>自拍 5 条短视频每天 1 条；本地推 100 元/天测 3 条素材；邀约 20 个本地达人寄样/置换</td><td>视频完播、团购点击率 ≥6%、下单转化 ≥3%</td></tr>
+        <tr><td>D8–D14</td><td>达人集中发布 10–15 条；本地推加到 200–300 元/天；午晚两场直播各 1 小时；盯核销与加购</td><td>核销率 ≥70%、加购率 ≥25%、好评率 ≥95%</td></tr>
+        <tr class="total"><td>首月目标</td><td colspan="2">引流款核销 300–500 单（占销量 60%），128/178 两款占 25%，加购带动桌均客单从 79 拉到 95+；测试预算 ≤5000 元（达人 3000 + 本地推 2100）</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>七、上线前必须核对的 3 个数字（决定要不要改方案）</h2>
+  <div class="card">
+    <ol>
+      <li><b>30 元/斤是「熟杂净重」还是「生杂进价」？</b>本方案按熟杂净重算。如果 30 元是生杂，按出成率 0.6 算熟杂要 50 元/斤，8 两成本变 40 元，79 元利润只剩 16.2 元——此时三条路：<b>6 两净杂卖 84.9</b>（利润 31.7）、<b>5 两净杂卖 79</b>（利润 31.2，但双人偏薄）、或保持 8 两把价格提到 <b>93.9</b>（利润 30.2，但失去 7 字头点击优势）。</li>
+      <li><b>点评 124 元双人餐的「新鲜牛杂煲」实际净杂几斤？</b>如果只有 1 斤，那 79 元 8 两会让点评客觉得「贵 45 元只多 2 两」——此时抖音引流款改成 <b>1 斤净杂卖 88</b>（成本 48，利润 34.6，佣金 3%），划线价 162 元（5.4 折），其他不变。</li>
+      <li><b>配菜、酱料、茶位、燃气的实际采购价。</b>把数字填进页面计算器，利润低于 30 就按上面的触发线调克重或调价。</li>
+    </ol>
+  </div>
+
+  <h2>八、风险清单</h2>
+  <div class="card">
+    <ul>
+      <li><b>别写「自助 / 任吃 / 无限续」</b>：抖音对与实际不符的描述会判虚假宣传，且容易招「和自助比」的差评。</li>
+      <li><b>别用极限词</b>：最、第一、顶级、绝对——团购标题和短视频文案都别碰，本方案文案已避开。</li>
+      <li><b>达人佣金守 5% 上限</b>：8% 就掉到 28.2，白忙。</li>
+      <li><b>周末爆单</b>：门店约 30 个餐位，周末晚市给引流款设每日库存上限（如 30 份），等位送小菜，别让 4.6 分被排队拖垮。</li>
+      <li><b>牛杂涨价</b>：进价 ≥33 元/斤或单份成本 ≥44.2 元就触发调克重/调价，不要硬扛。</li>
+      <li><b>点评老客比价</b>：店员统一口径「抖音是尝鲜份量 8 两，点评是大份量」，不补差价、不换菜，避免当场上矛盾。</li>
+    </ul>
+  </div>
+
+  <footer>
+    数据与口径说明：门店评分/评价数、竞品与自助价格带来自 2026-12-15《好德食牛杂煲竞品分析报告》（大众点评 + 抖音搜索快照，含容桂牛杂自助 38.9 元/人、双人 76.9 元）；点评套餐价格来自 2026-12-24 门店大众点评页面截图；平台费率参考 2026-12 公开报道（抖音主站火锅类目 2.5%，抖省省渠道 5.5%）。配菜/耗材成本为估算，需以门店实际采购价替换。本页含 AI 测算，仅供经营决策参考。<br>
+    以上内容由 AI 生成，仅供参考，请结合实际情况谨慎甄别。
+  </footer>
+</div>
+
+<script>
+(function(){
+  var ids=['price','gram','beef','side','ops','fee','comm'];
+  function $(id){return document.getElementById(id)}
+  function calc(){
+    var price=parseFloat($('price').value)||0;
+    var gram=parseFloat($('gram').value)||0;
+    var beef=parseFloat($('beef').value)||0;
+    var side=parseFloat($('side').value)||0;
+    var ops=parseFloat($('ops').value)||0;
+    var fee=(parseFloat($('fee').value)||0)/100;
+    var comm=(parseFloat($('comm').value)||0)/100;
+    var beefCost=beef*gram/500;
+    var bom=beefCost+side+ops;
+    var net=price*(1-fee-comm);
+    var profit=net-bom;
+    var margin=price>0?profit/price*100:0;
+    $('net').textContent='¥'+net.toFixed(2);
+    $('bom').textContent='¥'+bom.toFixed(2)+'（牛杂 '+beefCost.toFixed(2)+'）';
+    $('margin').textContent=margin.toFixed(1)+'%';
+    $('profit').textContent=(profit>=0?'+':'')+profit.toFixed(2);
+    var st=$('status');
+    if(profit>=30){st.className='status ok';st.textContent='✓ 达标：单份净赚 '+profit.toFixed(2)+' 元（≥30）';}
+    else {st.className='status bad';st.textContent='✗ 破线：单份只赚 '+profit.toFixed(2)+' 元（差 '+(30-profit).toFixed(2)+' 元）';}
+    var h='';
+    if(profit<30){
+      var needComm=(1-fee-profit/price)*100;
+      var maxComm=((price*(1-fee)-bom-30)/price*100);
+      h='想守住 30 元：佣金需 ≤ '+(maxComm>0?maxComm.toFixed(1):'0')+'%；或把成本压到 ¥'+(net-30).toFixed(2)+' 以内；或提价到 ¥'+((bom+30)/(1-fee-comm)).toFixed(1)+'。';
+    } else {
+      var maxBom=net-30;
+      h='还有 ¥'+(profit-30).toFixed(2)+' 安全垫：成本涨到 ¥'+maxBom.toFixed(2)+' 或佣金涨到 '+(((price*(1-fee)-bom-30)/price)*100).toFixed(1)+'% 才会破线。';
+    }
+    $('hint').textContent=h;
+  }
+  ids.forEach(function(id){$(id).addEventListener('input',calc)});
+  calc();
+})();
+</script>
+</body>
+</html>
